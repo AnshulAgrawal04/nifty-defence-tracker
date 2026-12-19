@@ -1764,3 +1764,4 @@ triggered_at,status,duration_seconds,message
 2026-12-19 12:28:55,Success,0.23,
 2026-12-19 18:30:12,Success,0.46,
 2026-12-19 23:00:45,Failed,0.15,403 Client Error: Forbidden for url: https://www.nseindia.com/api/allIndices
+2026-12-20 02:00:55,Failed,0.17,403 Client Error: Forbidden for url: https://www.nseindia.com/api/allIndices
