@@ -22,7 +22,7 @@
       "advances": "8",
       "unchanged": "0",
       "perChange365d": -3.3,
-      "perChange30d": -0.27,
+      "perChange30d": -2.09,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -34,7 +34,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "INDICES ELIGIBLE IN DERIVATIVES",
@@ -58,7 +58,7 @@
       "advances": "10",
       "unchanged": "0",
       "perChange365d": 3.86,
-      "perChange30d": -0.87,
+      "perChange30d": -1.61,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -70,7 +70,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-NEXT-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-NEXT-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-NEXT-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "INDICES ELIGIBLE IN DERIVATIVES",
@@ -94,7 +94,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": 6.41,
-      "perChange30d": 0.63,
+      "perChange30d": -1.14,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -106,7 +106,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-BANK.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-BANK.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-BANK.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "INDICES ELIGIBLE IN DERIVATIVES",
@@ -130,7 +130,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": 2.57,
-      "perChange30d": 0.43,
+      "perChange30d": -1.71,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -142,7 +142,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-FIN-SERVICE.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-FIN-SERVICE.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-FIN-SERVICE.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "INDICES ELIGIBLE IN DERIVATIVES",
@@ -166,7 +166,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": 2.68,
-      "perChange30d": -0.12,
+      "perChange30d": -0.37,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -178,7 +178,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MID-SELECT.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MID-SELECT.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MID-SELECT.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "INDICES ELIGIBLE IN DERIVATIVES",
@@ -202,7 +202,7 @@
       "advances": "25",
       "unchanged": "0",
       "perChange365d": -2.09,
-      "perChange30d": -0.9,
+      "perChange30d": -2.23,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -214,7 +214,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-FPI-150.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-FPI-150.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-FPI-150.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -238,7 +238,7 @@
       "advances": "18",
       "unchanged": "0",
       "perChange365d": -2.09,
-      "perChange30d": -0.38,
+      "perChange30d": -2,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -250,7 +250,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-100.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-100.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-100.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -274,7 +274,7 @@
       "advances": "38",
       "unchanged": "0",
       "perChange365d": -1.59,
-      "perChange30d": -0.47,
+      "perChange30d": -1.84,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -286,7 +286,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-200.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-200.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-200.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -310,7 +310,7 @@
       "advances": "130",
       "unchanged": "1",
       "perChange365d": -0.78,
-      "perChange30d": -0.35,
+      "perChange30d": -1.5,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -322,7 +322,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-500.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-500.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-500.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -346,7 +346,7 @@
       "advances": "8",
       "unchanged": "0",
       "perChange365d": 2.67,
-      "perChange30d": 0.08,
+      "perChange30d": -0.38,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -358,7 +358,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MIDCAP-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MIDCAP-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MIDCAP-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -382,7 +382,7 @@
       "advances": "20",
       "unchanged": "0",
       "perChange365d": 0.69,
-      "perChange30d": -0.87,
+      "perChange30d": -1.16,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -394,7 +394,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MIDCAP-100.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MIDCAP-100.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MIDCAP-100.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -418,7 +418,7 @@
       "advances": "33",
       "unchanged": "1",
       "perChange365d": 11.49,
-      "perChange30d": 2.22,
+      "perChange30d": 2.67,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -430,7 +430,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-SMLCAP-100.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-SMLCAP-100.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-SMLCAP-100.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -451,7 +451,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 37.76,
-      "perChange30d": -28.47,
+      "perChange30d": -28.35,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -463,7 +463,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/INDIA-VIX.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/INDIA-VIX.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/INDIA-VIX.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -487,7 +487,7 @@
       "advances": "30",
       "unchanged": "0",
       "perChange365d": 0.22,
-      "perChange30d": -1.1,
+      "perChange30d": -1.31,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -499,7 +499,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MIDCAP-150.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MIDCAP-150.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MIDCAP-150.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -523,7 +523,7 @@
       "advances": "20",
       "unchanged": "0",
       "perChange365d": 17.08,
-      "perChange30d": 2.14,
+      "perChange30d": 2.63,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -535,7 +535,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-SMLCAP-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-SMLCAP-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-SMLCAP-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -559,7 +559,7 @@
       "advances": "82",
       "unchanged": "1",
       "perChange365d": 7.39,
-      "perChange30d": 1.2,
+      "perChange30d": 1.38,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -571,7 +571,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-SMLCAP-250.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-SMLCAP-250.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-SMLCAP-250.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -595,7 +595,7 @@
       "advances": "112",
       "unchanged": "1",
       "perChange365d": 2.58,
-      "perChange30d": -0.3,
+      "perChange30d": -0.38,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -607,7 +607,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MIDSML-400.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MIDSML-400.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MIDSML-400.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -631,7 +631,7 @@
       "advances": "130",
       "unchanged": "1",
       "perChange365d": 1.03,
-      "perChange30d": -0.18,
+      "perChange30d": -1.04,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -643,7 +643,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-MULTICAP.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-MULTICAP.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-MULTICAP.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -667,7 +667,7 @@
       "advances": "48",
       "unchanged": "0",
       "perChange365d": -0.8,
-      "perChange30d": -0.72,
+      "perChange30d": -1.67,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -679,7 +679,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-LARGEMID250.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-LARGEMID250.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-LARGEMID250.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -703,7 +703,7 @@
       "advances": "231",
       "unchanged": "2",
       "perChange365d": -0.37,
-      "perChange30d": -0.38,
+      "perChange30d": -1.46,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -715,7 +715,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-TOTAL-MKT.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-TOTAL-MKT.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-TOTAL-MKT.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -739,7 +739,7 @@
       "advances": "101",
       "unchanged": "1",
       "perChange365d": 9.26,
-      "perChange30d": -1.03,
+      "perChange30d": -0.38,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -751,7 +751,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MICROCAP250.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MICROCAP250.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MICROCAP250.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -775,7 +775,7 @@
       "advances": "130",
       "unchanged": "1",
       "perChange365d": 1.99,
-      "perChange30d": -0.11,
+      "perChange30d": -0.7,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -787,7 +787,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-LMS-EQL.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-LMS-EQL.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-LMS-EQL.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -811,7 +811,7 @@
       "advances": "183",
       "unchanged": "2",
       "perChange365d": 0,
-      "perChange30d": 0.58,
+      "perChange30d": 0.89,
       "date365dAgo": null,
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -823,7 +823,7 @@
       "chart365dPath": null,
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-SMALLCAP-500.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-SMALLCAP-500.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "BROAD MARKET INDICES",
@@ -847,7 +847,7 @@
       "advances": "112",
       "unchanged": "1",
       "perChange365d": 0,
-      "perChange30d": 0.04,
+      "perChange30d": 0.02,
       "date365dAgo": null,
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -859,7 +859,7 @@
       "chart365dPath": null,
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MIDSMALL-50-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MIDSMALL-50-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -883,7 +883,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": 0.13,
-      "perChange30d": -2,
+      "perChange30d": -3.12,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -895,7 +895,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-AUTO.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-AUTO.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-AUTO.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -919,7 +919,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": -0.41,
-      "perChange30d": 0.16,
+      "perChange30d": -2.01,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -931,7 +931,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-FINSRV25-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-FINSRV25-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-FINSRV25-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -955,7 +955,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -13.68,
-      "perChange30d": -1.53,
+      "perChange30d": -5.12,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -967,7 +967,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-FMCG.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-FMCG.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-FMCG.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -991,7 +991,7 @@
       "advances": "0",
       "unchanged": "0",
       "perChange365d": -18.97,
-      "perChange30d": -0.84,
+      "perChange30d": -1.94,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1003,7 +1003,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-IT.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-IT.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-IT.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1027,7 +1027,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": 11.89,
-      "perChange30d": -9.19,
+      "perChange30d": -4.97,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1039,7 +1039,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MEDIA.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MEDIA.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MEDIA.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1063,7 +1063,7 @@
       "advances": "5",
       "unchanged": "0",
       "perChange365d": 6.22,
-      "perChange30d": -3.45,
+      "perChange30d": -1.45,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1075,7 +1075,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-METAL.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-METAL.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-METAL.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1099,7 +1099,7 @@
       "advances": "7",
       "unchanged": "0",
       "perChange365d": 38.31,
-      "perChange30d": 11.27,
+      "perChange30d": 8.68,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1111,7 +1111,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-PHARMA.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-PHARMA.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-PHARMA.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1135,7 +1135,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": 11.05,
-      "perChange30d": -3.47,
+      "perChange30d": -3.83,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1147,7 +1147,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-PSU-BANK.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-PSU-BANK.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-PSU-BANK.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1171,7 +1171,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": 9.84,
-      "perChange30d": 1.96,
+      "perChange30d": -0.25,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1183,7 +1183,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-PVT-BANK.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-PVT-BANK.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-PVT-BANK.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1207,7 +1207,7 @@
       "advances": "0",
       "unchanged": "0",
       "perChange365d": 3.46,
-      "perChange30d": -2.77,
+      "perChange30d": -2.79,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1219,7 +1219,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-REALTY.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-REALTY.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-REALTY.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1243,7 +1243,7 @@
       "advances": "5",
       "unchanged": "0",
       "perChange365d": 29.43,
-      "perChange30d": 9.48,
+      "perChange30d": 7.2,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1255,7 +1255,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-HEALTHCARE.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-HEALTHCARE.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-HEALTHCARE.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1279,7 +1279,7 @@
       "advances": "5",
       "unchanged": "0",
       "perChange365d": 1.59,
-      "perChange30d": -3.7,
+      "perChange30d": -3.57,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1291,7 +1291,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-CONSR-DURBL.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-CONSR-DURBL.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-CONSR-DURBL.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1315,7 +1315,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": -8.42,
-      "perChange30d": -3.13,
+      "perChange30d": -4.08,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1327,7 +1327,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-OIL-AND-GAS.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-OIL-AND-GAS.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-OIL-AND-GAS.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1351,7 +1351,7 @@
       "advances": "13",
       "unchanged": "0",
       "perChange365d": 36.3,
-      "perChange30d": 10.23,
+      "perChange30d": 8.57,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1363,7 +1363,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MIDSML-HLTH.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MIDSML-HLTH.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MIDSML-HLTH.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1387,7 +1387,7 @@
       "advances": "9",
       "unchanged": "0",
       "perChange365d": -1.72,
-      "perChange30d": -1.3,
+      "perChange30d": -2.54,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1399,7 +1399,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-FINSEREXBNK.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-FINSEREXBNK.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-FINSEREXBNK.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1423,7 +1423,7 @@
       "advances": "10",
       "unchanged": "0",
       "perChange365d": 6.94,
-      "perChange30d": -0.67,
+      "perChange30d": -1.21,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1435,7 +1435,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MS-FIN-SERV.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MS-FIN-SERV.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MS-FIN-SERV.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1459,7 +1459,7 @@
       "advances": "2",
       "unchanged": "0",
       "perChange365d": -4.15,
-      "perChange30d": -2.31,
+      "perChange30d": -0.92,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1471,7 +1471,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MS-IT-TELCM.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MS-IT-TELCM.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MS-IT-TELCM.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1495,7 +1495,7 @@
       "advances": "7",
       "unchanged": "0",
       "perChange365d": -0.73,
-      "perChange30d": 1.13,
+      "perChange30d": 1.81,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1507,7 +1507,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-CHEMICALS.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-CHEMICALS.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-CHEMICALS.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1531,7 +1531,7 @@
       "advances": "17",
       "unchanged": "0",
       "perChange365d": 31.63,
-      "perChange30d": 8.94,
+      "perChange30d": 7.03,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1543,7 +1543,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-HEALTH.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-HEALTH.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-HEALTH.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1567,7 +1567,7 @@
       "advances": "5",
       "unchanged": "0",
       "perChange365d": 0,
-      "perChange30d": -0.7,
+      "perChange30d": -0.5,
       "date365dAgo": null,
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1579,7 +1579,7 @@
       "chart365dPath": null,
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-REITS-REALTY.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-REITS-REALTY.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "SECTORAL INDICES",
@@ -1603,7 +1603,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": 0,
-      "perChange30d": -9.79,
+      "perChange30d": -10.95,
       "date365dAgo": null,
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1615,7 +1615,7 @@
       "chart365dPath": null,
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-CEMENT.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-CEMENT.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1639,7 +1639,7 @@
       "advances": "7",
       "unchanged": "0",
       "perChange365d": -10.07,
-      "perChange30d": -1.98,
+      "perChange30d": -3.32,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1651,7 +1651,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-DIV-OPPS-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-DIV-OPPS-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-DIV-OPPS-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1675,7 +1675,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -3.97,
-      "perChange30d": 1.97,
+      "perChange30d": -0.15,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1687,7 +1687,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-GROWSECT-15.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-GROWSECT-15.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-GROWSECT-15.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1711,7 +1711,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": -1.59,
-      "perChange30d": 1.6,
+      "perChange30d": -0.6,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1723,7 +1723,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY100-QUALTY30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY100-QUALTY30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY100-QUALTY30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1747,7 +1747,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": -7.29,
-      "perChange30d": -0.61,
+      "perChange30d": -2.48,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1759,7 +1759,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY50-VALUE-20.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-VALUE-20.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-VALUE-20.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1780,7 +1780,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": -11.37,
-      "perChange30d": -1.19,
+      "perChange30d": -4.69,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1792,7 +1792,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY50-TR-2X-LEV.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-TR-2X-LEV.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-TR-2X-LEV.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1813,7 +1813,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": -13.15,
-      "perChange30d": -1.19,
+      "perChange30d": -4.69,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1825,7 +1825,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY50-PR-2X-LEV.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-PR-2X-LEV.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-PR-2X-LEV.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1846,7 +1846,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 5.51,
-      "perChange30d": 0.61,
+      "perChange30d": 2.5,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1858,7 +1858,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY50-TR-1X-INV.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-TR-1X-INV.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-TR-1X-INV.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1879,7 +1879,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 6.51,
-      "perChange30d": 0.61,
+      "perChange30d": 2.48,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1891,7 +1891,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY50-PR-1X-INV.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-PR-1X-INV.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-PR-1X-INV.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1924,7 +1924,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY50-DIV-POINT.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-DIV-POINT.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-DIV-POINT.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1948,7 +1948,7 @@
       "advances": "16",
       "unchanged": "0",
       "perChange365d": 6.81,
-      "perChange30d": 2.79,
+      "perChange30d": 3.51,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1960,7 +1960,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-ALPHA-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-ALPHA-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-ALPHA-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -1984,7 +1984,7 @@
       "advances": "8",
       "unchanged": "0",
       "perChange365d": 0.71,
-      "perChange30d": -0.45,
+      "perChange30d": -2.03,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -1996,7 +1996,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY50-EQL-WGT.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-EQL-WGT.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-EQL-WGT.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2020,7 +2020,7 @@
       "advances": "18",
       "unchanged": "0",
       "perChange365d": 1.98,
-      "perChange30d": -0.98,
+      "perChange30d": -2.06,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2032,7 +2032,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY100-EQL-WGT.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY100-EQL-WGT.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY100-EQL-WGT.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2056,7 +2056,7 @@
       "advances": "2",
       "unchanged": "0",
       "perChange365d": -3.3,
-      "perChange30d": -0.24,
+      "perChange30d": -2.12,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2068,7 +2068,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY100-LOWVOL30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY100-LOWVOL30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY100-LOWVOL30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2092,7 +2092,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": -8.54,
-      "perChange30d": -0.38,
+      "perChange30d": -1.95,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2104,7 +2104,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY200-QUALTY30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY200-QUALTY30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY200-QUALTY30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2128,7 +2128,7 @@
       "advances": "7",
       "unchanged": "0",
       "perChange365d": -1.29,
-      "perChange30d": 0.03,
+      "perChange30d": -1.45,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2140,7 +2140,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-ALPHALOWVOL.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-ALPHALOWVOL.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-ALPHALOWVOL.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2164,7 +2164,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": -3.95,
-      "perChange30d": 1.58,
+      "perChange30d": 1.92,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2176,7 +2176,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY200MOMENTM30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY200MOMENTM30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY200MOMENTM30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2200,7 +2200,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": -5.59,
-      "perChange30d": -2.01,
+      "perChange30d": -1.97,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2212,7 +2212,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-M150-QLTY50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-M150-QLTY50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-M150-QLTY50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2236,7 +2236,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": 3.43,
-      "perChange30d": -1.07,
+      "perChange30d": -0.89,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2248,7 +2248,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY200-ALPHA-30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY200-ALPHA-30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY200-ALPHA-30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2272,7 +2272,7 @@
       "advances": "9",
       "unchanged": "0",
       "perChange365d": 2.15,
-      "perChange30d": 2.87,
+      "perChange30d": 2.88,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2284,7 +2284,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTYM150MOMNTM50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTYM150MOMNTM50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTYM150MOMNTM50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2308,7 +2308,7 @@
       "advances": "15",
       "unchanged": "0",
       "perChange365d": 3.64,
-      "perChange30d": 3.36,
+      "perChange30d": 3.89,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2320,7 +2320,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500MOMENTM50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500MOMENTM50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500MOMENTM50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2344,7 +2344,7 @@
       "advances": "24",
       "unchanged": "0",
       "perChange365d": 8,
-      "perChange30d": 1.77,
+      "perChange30d": 1.62,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2356,7 +2356,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTYMS400-MQ-100.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTYMS400-MQ-100.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTYMS400-MQ-100.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2380,7 +2380,7 @@
       "advances": "34",
       "unchanged": "0",
       "perChange365d": 8.82,
-      "perChange30d": 1.48,
+      "perChange30d": 1.42,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2392,7 +2392,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTYSML250MQ-100.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTYSML250MQ-100.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTYSML250MQ-100.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2416,7 +2416,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -8.16,
-      "perChange30d": -1.23,
+      "perChange30d": -3,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2428,7 +2428,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-TOP-10-EW.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-TOP-10-EW.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-TOP-10-EW.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2452,7 +2452,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": 1.45,
-      "perChange30d": 2.32,
+      "perChange30d": -0.14,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2464,7 +2464,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-AQL-30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-AQL-30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-AQL-30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2488,7 +2488,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": -6.83,
-      "perChange30d": 0.87,
+      "perChange30d": -1.05,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2500,7 +2500,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-AQLV-30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-AQLV-30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-AQLV-30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2524,7 +2524,7 @@
       "advances": "14",
       "unchanged": "0",
       "perChange365d": 6.55,
-      "perChange30d": -4.21,
+      "perChange30d": -4.44,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2536,7 +2536,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-HIGHBETA-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-HIGHBETA-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-HIGHBETA-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2560,7 +2560,7 @@
       "advances": "7",
       "unchanged": "0",
       "perChange365d": -3.13,
-      "perChange30d": -0.25,
+      "perChange30d": -2.25,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2572,7 +2572,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-LOW-VOL-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-LOW-VOL-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-LOW-VOL-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2596,7 +2596,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": -2.4,
-      "perChange30d": 1.52,
+      "perChange30d": -1.19,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2608,7 +2608,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-QLTY-LV-30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-QLTY-LV-30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-QLTY-LV-30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2632,7 +2632,7 @@
       "advances": "19",
       "unchanged": "0",
       "perChange365d": -4.88,
-      "perChange30d": -0.82,
+      "perChange30d": -0.47,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2644,7 +2644,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-SML250-Q50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-SML250-Q50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-SML250-Q50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2668,7 +2668,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -5.89,
-      "perChange30d": -1.05,
+      "perChange30d": -3.09,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2680,7 +2680,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-TOP-15-EW.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-TOP-15-EW.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-TOP-15-EW.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2704,7 +2704,7 @@
       "advances": "10",
       "unchanged": "0",
       "perChange365d": -4.05,
-      "perChange30d": -1.87,
+      "perChange30d": -1.84,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2716,7 +2716,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY100-ALPHA-30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY100-ALPHA-30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY100-ALPHA-30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2740,7 +2740,7 @@
       "advances": "8",
       "unchanged": "0",
       "perChange365d": 0.36,
-      "perChange30d": -1.79,
+      "perChange30d": -2.46,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2752,7 +2752,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY200-VALUE-30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY200-VALUE-30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY200-VALUE-30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2776,7 +2776,7 @@
       "advances": "130",
       "unchanged": "1",
       "perChange365d": 0.86,
-      "perChange30d": -0.7,
+      "perChange30d": -0.94,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2788,7 +2788,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-EW.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-EW.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-EW.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2812,7 +2812,7 @@
       "advances": "14",
       "unchanged": "0",
       "perChange365d": -2.06,
-      "perChange30d": 2.13,
+      "perChange30d": 2.08,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2824,7 +2824,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MULTI-MQ-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MULTI-MQ-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MULTI-MQ-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2848,7 +2848,7 @@
       "advances": "14",
       "unchanged": "0",
       "perChange365d": -0.11,
-      "perChange30d": -1.93,
+      "perChange30d": -2.2,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2860,7 +2860,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-VALUE-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-VALUE-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-VALUE-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2884,7 +2884,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -2.54,
-      "perChange30d": 0.67,
+      "perChange30d": -1.26,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2896,7 +2896,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-TOP-20-EW.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-TOP-20-EW.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-TOP-20-EW.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2920,7 +2920,7 @@
       "advances": "7",
       "unchanged": "0",
       "perChange365d": -0.4,
-      "perChange30d": 0.57,
+      "perChange30d": -0.01,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2932,7 +2932,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-QLTY50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-QLTY50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-QLTY50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2956,7 +2956,7 @@
       "advances": "11",
       "unchanged": "0",
       "perChange365d": -1.91,
-      "perChange30d": -0.31,
+      "perChange30d": -1.78,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -2968,7 +2968,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-LOWVOL50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-LOWVOL50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-LOWVOL50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -2992,7 +2992,7 @@
       "advances": "11",
       "unchanged": "0",
       "perChange365d": -6.04,
-      "perChange30d": -0.61,
+      "perChange30d": -1.69,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3004,7 +3004,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-MQVLV50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-MQVLV50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-MQVLV50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -3025,7 +3025,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": -6.58,
-      "perChange30d": -0.31,
+      "perChange30d": -2.82,
       "date365dAgo": null,
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3037,7 +3037,7 @@
       "chart365dPath": null,
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-USD.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-USD.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -3061,7 +3061,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -7.26,
-      "perChange30d": -1.01,
+      "perChange30d": -1.71,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3073,7 +3073,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-FLEXICAP.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-FLEXICAP.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-FLEXICAP.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "STRATEGY INDICES",
@@ -3097,7 +3097,7 @@
       "advances": "13",
       "unchanged": "0",
       "perChange365d": 4.94,
-      "perChange30d": 3.36,
+      "perChange30d": 3.14,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3109,7 +3109,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-TMMQ-50.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-TMMQ-50.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-TMMQ-50.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3133,7 +3133,7 @@
       "advances": "10",
       "unchanged": "0",
       "perChange365d": -3.28,
-      "perChange30d": -4.07,
+      "perChange30d": -3.85,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3145,7 +3145,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-COMMODITIES.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-COMMODITIES.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-COMMODITIES.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3169,7 +3169,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": -1.09,
-      "perChange30d": -1.01,
+      "perChange30d": -2.81,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3181,7 +3181,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-CONSUMPTION.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-CONSUMPTION.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-CONSUMPTION.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3205,7 +3205,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -2.07,
-      "perChange30d": 0.72,
+      "perChange30d": -0.08,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3217,7 +3217,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-CPSE.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-CPSE.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-CPSE.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3241,7 +3241,7 @@
       "advances": "11",
       "unchanged": "0",
       "perChange365d": 2.74,
-      "perChange30d": -1.63,
+      "perChange30d": -1.67,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3253,7 +3253,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-ENERGY.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-ENERGY.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-ENERGY.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3277,7 +3277,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": -4.8,
-      "perChange30d": -4.23,
+      "perChange30d": -4.91,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3289,7 +3289,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-INFRA.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-INFRA.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-INFRA.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3313,7 +3313,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": 4.04,
-      "perChange30d": -3.08,
+      "perChange30d": -4.44,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3325,7 +3325,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY100-LIQ-15.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY100-LIQ-15.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY100-LIQ-15.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3349,7 +3349,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": 1.84,
-      "perChange30d": 0.29,
+      "perChange30d": 0.39,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3361,7 +3361,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MID-LIQ-15.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MID-LIQ-15.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MID-LIQ-15.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3385,7 +3385,7 @@
       "advances": "5",
       "unchanged": "0",
       "perChange365d": -0.75,
-      "perChange30d": -1.42,
+      "perChange30d": -2.76,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3397,7 +3397,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MNC.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MNC.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MNC.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3421,7 +3421,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": -2.43,
-      "perChange30d": 1.48,
+      "perChange30d": 0.44,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3433,7 +3433,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-PSE.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-PSE.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-PSE.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3457,7 +3457,7 @@
       "advances": "3",
       "unchanged": "0",
       "perChange365d": -3.74,
-      "perChange30d": -0.19,
+      "perChange30d": -1.78,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3469,7 +3469,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-SERV-SECTOR.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-SERV-SECTOR.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-SERV-SECTOR.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3493,7 +3493,7 @@
       "advances": "10",
       "unchanged": "0",
       "perChange365d": -5.41,
-      "perChange30d": -1.55,
+      "perChange30d": -3.24,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3505,7 +3505,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY100ESGSECLDR.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY100ESGSECLDR.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY100ESGSECLDR.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3529,7 +3529,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": -9.89,
-      "perChange30d": 0.09,
+      "perChange30d": -0.37,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3541,7 +3541,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-IND-DIGITAL.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-IND-DIGITAL.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-IND-DIGITAL.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3565,7 +3565,7 @@
       "advances": "16",
       "unchanged": "0",
       "perChange365d": -1.77,
-      "perChange30d": -1.15,
+      "perChange30d": -2.7,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3577,7 +3577,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY100-ESG.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY100-ESG.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY100-ESG.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3601,7 +3601,7 @@
       "advances": "12",
       "unchanged": "0",
       "perChange365d": 4.65,
-      "perChange30d": 0.82,
+      "perChange30d": 0.21,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3613,7 +3613,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-INDIA-MFG.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-INDIA-MFG.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-INDIA-MFG.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3637,7 +3637,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -7.07,
-      "perChange30d": -1.59,
+      "perChange30d": -2.28,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3649,7 +3649,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-TATA-25-CAP.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-TATA-25-CAP.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-TATA-25-CAP.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3673,7 +3673,7 @@
       "advances": "22",
       "unchanged": "0",
       "perChange365d": 7.23,
-      "perChange30d": 1.61,
+      "perChange30d": 0.89,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3685,7 +3685,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MULTI-MFG.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MULTI-MFG.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MULTI-MFG.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3709,7 +3709,7 @@
       "advances": "18",
       "unchanged": "0",
       "perChange365d": -1.82,
-      "perChange30d": -2.49,
+      "perChange30d": -2.88,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3721,7 +3721,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MULTI-INFRA.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MULTI-INFRA.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MULTI-INFRA.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3745,7 +3745,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": 25.55,
-      "perChange30d": 10.63,
+      "perChange30d": 9.6,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3757,7 +3757,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-IND-DEFENCE.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-IND-DEFENCE.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-IND-DEFENCE.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3781,7 +3781,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -4.98,
-      "perChange30d": -3.07,
+      "perChange30d": -4.09,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3793,7 +3793,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-IND-TOURISM.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-IND-TOURISM.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-IND-TOURISM.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3817,7 +3817,7 @@
       "advances": "2",
       "unchanged": "0",
       "perChange365d": 29.26,
-      "perChange30d": 5.77,
+      "perChange30d": 5.55,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3829,7 +3829,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-CAPITAL-MKT.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-CAPITAL-MKT.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-CAPITAL-MKT.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3853,7 +3853,7 @@
       "advances": "7",
       "unchanged": "0",
       "perChange365d": 1.92,
-      "perChange30d": -0.23,
+      "perChange30d": -0.35,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3865,7 +3865,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-EV.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-EV.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-EV.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3889,7 +3889,7 @@
       "advances": "14",
       "unchanged": "0",
       "perChange365d": 1.32,
-      "perChange30d": -1.45,
+      "perChange30d": -2.28,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3901,7 +3901,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-NEW-CONSUMP.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-NEW-CONSUMP.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-NEW-CONSUMP.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3925,7 +3925,7 @@
       "advances": "11",
       "unchanged": "0",
       "perChange365d": -4.19,
-      "perChange30d": -4.97,
+      "perChange30d": -5.55,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3937,7 +3937,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-CORP-MAATR.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-CORP-MAATR.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-CORP-MAATR.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3961,7 +3961,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": 1.53,
-      "perChange30d": -1.9,
+      "perChange30d": -3.06,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -3973,7 +3973,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MOBILITY.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MOBILITY.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MOBILITY.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -3997,7 +3997,7 @@
       "advances": "16",
       "unchanged": "0",
       "perChange365d": -1.99,
-      "perChange30d": -1.15,
+      "perChange30d": -2.71,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4009,7 +4009,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY100-ENH-ESG.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY100-ENH-ESG.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY100-ENH-ESG.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4033,7 +4033,7 @@
       "advances": "4",
       "unchanged": "0",
       "perChange365d": -5.6,
-      "perChange30d": -5.52,
+      "perChange30d": -6.11,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4045,7 +4045,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-COREHOUSING.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-COREHOUSING.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-COREHOUSING.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4069,7 +4069,7 @@
       "advances": "11",
       "unchanged": "0",
       "perChange365d": 1.37,
-      "perChange30d": -2.14,
+      "perChange30d": -2.74,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4081,7 +4081,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-HOUSING.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-HOUSING.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-HOUSING.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4105,7 +4105,7 @@
       "advances": "65",
       "unchanged": "0",
       "perChange365d": 22.09,
-      "perChange30d": 4.38,
+      "perChange30d": 4.32,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4117,7 +4117,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-IPO.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-IPO.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-IPO.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4141,7 +4141,7 @@
       "advances": "2",
       "unchanged": "0",
       "perChange365d": -3.9,
-      "perChange30d": -2.05,
+      "perChange30d": -3.11,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4153,7 +4153,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-MS-IND-CONS.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-MS-IND-CONS.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-MS-IND-CONS.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4177,7 +4177,7 @@
       "advances": "2",
       "unchanged": "0",
       "perChange365d": -3.19,
-      "perChange30d": -0.74,
+      "perChange30d": -2.89,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4189,7 +4189,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-NONCYC-CONS.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-NONCYC-CONS.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-NONCYC-CONS.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4213,7 +4213,7 @@
       "advances": "18",
       "unchanged": "0",
       "perChange365d": -7.3,
-      "perChange30d": -4.29,
+      "perChange30d": -5.38,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4225,7 +4225,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-RURAL.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-RURAL.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-RURAL.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4249,7 +4249,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -4.53,
-      "perChange30d": 0.62,
+      "perChange30d": -1.4,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4261,7 +4261,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-SHARIAH-25.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-SHARIAH-25.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-SHARIAH-25.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4285,7 +4285,7 @@
       "advances": "5",
       "unchanged": "0",
       "perChange365d": 2.11,
-      "perChange30d": -0.83,
+      "perChange30d": -1.97,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4297,7 +4297,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-TRANS-LOGIS.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-TRANS-LOGIS.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-TRANS-LOGIS.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4321,7 +4321,7 @@
       "advances": "1",
       "unchanged": "0",
       "perChange365d": -8.94,
-      "perChange30d": 2.15,
+      "perChange30d": -0.18,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4333,7 +4333,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY50-SHARIAH.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY50-SHARIAH.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY50-SHARIAH.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4357,7 +4357,7 @@
       "advances": "44",
       "unchanged": "0",
       "perChange365d": -3.25,
-      "perChange30d": 0.9,
+      "perChange30d": -0.17,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4369,7 +4369,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY500-SHARIAH.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY500-SHARIAH.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY500-SHARIAH.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4390,7 +4390,7 @@
       "pb": "2.58",
       "dy": "0.07",
       "perChange365d": -4.88,
-      "perChange30d": -1.99,
+      "perChange30d": -1.43,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4402,7 +4402,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-SME-EMERGE.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-SME-EMERGE.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-SME-EMERGE.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4426,7 +4426,7 @@
       "advances": "6",
       "unchanged": "0",
       "perChange365d": 3.68,
-      "perChange30d": 5.13,
+      "perChange30d": 4.17,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4438,7 +4438,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-INTERNET.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-INTERNET.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-INTERNET.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4462,7 +4462,7 @@
       "advances": "18",
       "unchanged": "1",
       "perChange365d": -17.42,
-      "perChange30d": -8.85,
+      "perChange30d": -7.07,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4474,7 +4474,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-WAVES.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-WAVES.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-WAVES.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4498,7 +4498,7 @@
       "advances": "17",
       "unchanged": "0",
       "perChange365d": 1.31,
-      "perChange30d": -2.21,
+      "perChange30d": -2.48,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4510,7 +4510,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-INFRALOG.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-INFRALOG.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-INFRALOG.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4534,7 +4534,7 @@
       "advances": "2",
       "unchanged": "0",
       "perChange365d": -28,
-      "perChange30d": -3.16,
+      "perChange30d": -3.07,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4546,7 +4546,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-RAILWAYSPSU.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-RAILWAYSPSU.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-RAILWAYSPSU.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "THEMATIC INDICES",
@@ -4570,7 +4570,7 @@
       "advances": "16",
       "unchanged": "0",
       "perChange365d": -2.31,
-      "perChange30d": -2.33,
+      "perChange30d": -3.04,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4582,7 +4582,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTYCONGLOMERATE.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTYCONGLOMERATE.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTYCONGLOMERATE.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4603,7 +4603,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 2.35,
-      "perChange30d": 0.26,
+      "perChange30d": -0.07,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4615,7 +4615,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-GS-8-13YR.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-GS-8-13YR.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-GS-8-13YR.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4636,7 +4636,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 1.59,
-      "perChange30d": 0.26,
+      "perChange30d": -0.11,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4648,7 +4648,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-GS-10YR.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-GS-10YR.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-GS-10YR.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4669,7 +4669,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": -5.18,
-      "perChange30d": -0.35,
+      "perChange30d": -0.68,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4681,7 +4681,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-GS-10YR-CLN.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-GS-10YR-CLN.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-GS-10YR-CLN.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4702,7 +4702,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 3.67,
-      "perChange30d": 0.45,
+      "perChange30d": 0.33,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4714,7 +4714,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-GS-4-8YR.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-GS-4-8YR.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-GS-4-8YR.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4735,7 +4735,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 4.16,
-      "perChange30d": 0.2,
+      "perChange30d": -0.03,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4747,7 +4747,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-GS-11-15YR.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-GS-11-15YR.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-GS-11-15YR.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4768,7 +4768,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 2.42,
-      "perChange30d": 0.68,
+      "perChange30d": 0.47,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4780,7 +4780,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-GS-15YRPLUS.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-GS-15YRPLUS.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-GS-15YRPLUS.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4801,7 +4801,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 2.86,
-      "perChange30d": 0.36,
+      "perChange30d": 0.08,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4813,7 +4813,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/NIFTY-GS-COMPSITE.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/NIFTY-GS-COMPSITE.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/NIFTY-GS-COMPSITE.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4834,7 +4834,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 2.95,
-      "perChange30d": -0.15,
+      "perChange30d": -0.13,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4846,7 +4846,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/BHARATBOND-APR30.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/BHARATBOND-APR30.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/BHARATBOND-APR30.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4867,7 +4867,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 2.42,
-      "perChange30d": -0.29,
+      "perChange30d": -0.3,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4879,7 +4879,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/BHARATBOND-APR31.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/BHARATBOND-APR31.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/BHARATBOND-APR31.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4900,7 +4900,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 1.61,
-      "perChange30d": -0.47,
+      "perChange30d": -0.54,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4912,7 +4912,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/BHARATBOND-APR32.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/BHARATBOND-APR32.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/BHARATBOND-APR32.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     },
     {
       "key": "FIXED INCOME INDICES",
@@ -4933,7 +4933,7 @@
       "pb": "0",
       "dy": "0",
       "perChange365d": 1.26,
-      "perChange30d": -0.49,
+      "perChange30d": -0.55,
       "date365dAgo": "24-Dec-2025",
       "date30dAgo": "23-Nov-2026",
       "previousDay": "24-Dec-2026",
@@ -4945,7 +4945,7 @@
       "chart365dPath": "https://nsearchives.nseindia.com/365d/BHARATBOND-APR33.svg",
       "chart30dPath": "https://nsearchives.nseindia.com/30d/BHARATBOND-APR33.svg",
       "chartTodayPath": "https://nsearchives.nseindia.com/today/BHARATBOND-APR33.svg",
-      "captured_at": "2026-12-25 07:19:06"
+      "captured_at": "2026-12-25 13:58:03"
     }
   ],
   "timestamp": "24-Dec-2026 15:40",
